@@ -507,7 +507,7 @@ m = folium.Map(
         st.session_state.map_lon,
     ],
     zoom_start=st.session_state.map_zoom,
-    tiles="CartoDB positron",
+    tiles="OpenStreetMap",
     control_scale=True,
 )
 
